@@ -97,3 +97,7 @@ Length: community prompts for a 15-second clip are often very long (reported fig
 - When an error is local, prefer a partial edit if your tool supports editing an existing clip: "Around the N-second mark, change only X from A to B. Keep the characters, movement, camera, lighting, composition and timing unchanged." (a pattern reported for Seedance 2.5 in a platform prompting guide).
 - Look at the last half second and at all four edges of the frame: things that were mentioned as "about to happen" may already have happened.
 - Re-submitting the same prompt gives a different composition and acting; sometimes better. Changing the image is the cheaper first move when the problem is layout.
+
+## Lip sync: decide it before you shoot
+
+Let the video model speak the line itself, so mouth and voice are generated together. Write the exact line into the prompt and attach a reference audio of the character's voice, telling the model to use it only for voice timbre (or, if your tool accepts a finished voice line as an audio input, attach that line and say "use this audio as the dialogue and match the lip movements to it", with the second it starts and ends). Do not shoot silent clips and lay a separately generated voice over them later, and do not stretch or speed-change footage to fit a voice track: the mouth shapes will not match the words, and it cannot be fixed in the edit. For a talking-head presenter, generate the avatar clip directly from the final script or final audio, separately for each language, and never swap its audio afterwards.
